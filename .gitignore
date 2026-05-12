@@ -1,0 +1,17 @@
+
+# Node
+node_modules/
+dist/
+
+# API samples
+.api-samples/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store

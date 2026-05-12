@@ -1,0 +1,59 @@
+{
+  "name": "@harveys-software/zoho-finance-client",
+  "version": "0.0.1",
+  "description": "A client for Zoho Finance APIs",
+  "author": "Harveys of Oldham Ltd",
+  "homepage": "https://github.com/Harveys-Workwear/zoho-finance-client#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Harveys-Workwear/zoho-finance-client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Harveys-Workwear/zoho-finance-client/issues",
+    "email": "michael.holland@harveys.co.uk"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.cjs",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "sample:endpoints": "node scripts/sample-endpoints.js",
+    "generate:response-types": "node scripts/generate-response-types.js",
+    "types:from-api": "npm run sample:endpoints && npm run generate:response-types",
+    "test": "jest"
+  },
+  "keywords": [
+    "zoho",
+    "finance",
+    "books",
+    "client",
+    "api"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@swc/core": "^1.15.33",
+    "@swc/jest": "^0.2.39",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.6.2",
+    "dotenv": "^17.4.2",
+    "jest": "^30.4.2",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  }
+}
